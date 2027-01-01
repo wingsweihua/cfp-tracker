@@ -1,0 +1,60 @@
+{
+  "updated": "2027-01-01T19:13:08Z",
+  "agency": "U.S. Department of Agriculture",
+  "opportunities": [
+    {
+      "id": "USDA-NIFA-OP-012541",
+      "title": "Research Facilities Act Program",
+      "agency": "National Institute of Food and Agriculture",
+      "open_date": "2026-11-16",
+      "close_date": "2027-03-15",
+      "status": "posted",
+      "link": "https://www.grants.gov/search-results-detail/364271",
+      "description": "",
+      "opp_number": "USDA-NIFA-OP-012541",
+      "relevance": {
+        "AI": 0,
+        "Transportation": 0,
+        "Health": 0,
+        "Spatiotemporal": 0
+      },
+      "relevance_total": 0
+    },
+    {
+      "id": "RBCS-2026-AIC",
+      "title": "Agriculture Innovation Center Grant Program",
+      "agency": "Rural Business-Cooperative Service ",
+      "open_date": "2026-09-09",
+      "close_date": "2027-01-31",
+      "status": "posted",
+      "link": "https://www.grants.gov/search-results-detail/363833",
+      "description": "",
+      "opp_number": "RBCS-2026-AIC",
+      "relevance": {
+        "AI": 0,
+        "Transportation": 0,
+        "Health": 0,
+        "Spatiotemporal": 0
+      },
+      "relevance_total": 0
+    },
+    {
+      "id": "RDBCP-REAP-RES-EEI-2019",
+      "title": "Renewable Energy Systems and Energy Efficiency Improvements Program",
+      "agency": "Rural Business-Cooperative Service ",
+      "open_date": "2018-10-30",
+      "close_date": "",
+      "status": "posted",
+      "link": "https://www.grants.gov/search-results-detail/310029",
+      "description": "",
+      "opp_number": "RDBCP-REAP-RES-EEI-2019",
+      "relevance": {
+        "AI": 0,
+        "Transportation": 0,
+        "Health": 0,
+        "Spatiotemporal": 0
+      },
+      "relevance_total": 0
+    }
+  ]
+}
